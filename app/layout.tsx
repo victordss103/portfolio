@@ -4,6 +4,7 @@ import "./globals.css";
 import { Anek_Telugu } from "next/font/google";
 import { GeistSans } from "geist/font/sans";
 import { ThemeProvider } from "@/components/ui/ThemeProvider";
+import { Analytics } from "@vercel/analytics/next";
 
 const anek = Anek_Telugu({ subsets: ["latin"], variable: "--font-caption" });
 
@@ -40,6 +41,7 @@ export default function RootLayout({
         >
           {children}
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
